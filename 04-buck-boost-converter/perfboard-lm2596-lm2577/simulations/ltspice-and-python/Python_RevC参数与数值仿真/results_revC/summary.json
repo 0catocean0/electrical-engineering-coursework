@@ -1,0 +1,135 @@
+{
+  "status": "prototype release sizing only; closed-loop, transient and hardware pending",
+  "input_basis": "regulated 24V bench supply; 23/24/25V sensitivity, not a verified input range",
+  "rows": [
+    {
+      "mode": "buck",
+      "corner": "nominal",
+      "vin_V": 23.0,
+      "duty": 0.7479821156367367,
+      "IL_min_A": 1.9362706770357194,
+      "IL_peak_A": 2.063655073018194,
+      "ripple_mVpp": 3.8074706437800643,
+      "calibrated_mean_V": 16.00000000000854
+    },
+    {
+      "mode": "buck",
+      "corner": "nominal",
+      "vin_V": 24.0,
+      "duty": 0.715879888865051,
+      "IL_min_A": 1.9281572474222204,
+      "IL_peak_A": 2.0717680361948845,
+      "ripple_mVpp": 4.29248718866404,
+      "calibrated_mean_V": 15.999999999990987
+    },
+    {
+      "mode": "buck",
+      "corner": "nominal",
+      "vin_V": 25.0,
+      "duty": 0.6864198198579955,
+      "IL_min_A": 1.920712408499037,
+      "IL_peak_A": 2.0792140898253457,
+      "ripple_mVpp": 4.737585001079125,
+      "calibrated_mean_V": 15.999999999996051
+    },
+    {
+      "mode": "buck",
+      "corner": "LCf_low",
+      "vin_V": 23.0,
+      "duty": 0.7479822163591848,
+      "IL_min_A": 1.8913246097069176,
+      "IL_peak_A": 2.1084596495763073,
+      "ripple_mVpp": 6.490784395751348,
+      "calibrated_mean_V": 16.000000000008573
+    },
+    {
+      "mode": "buck",
+      "corner": "LCf_low",
+      "vin_V": 24.0,
+      "duty": 0.7158800042287442,
+      "IL_min_A": 1.8774943398978068,
+      "IL_peak_A": 2.1222885640192692,
+      "ripple_mVpp": 7.317674889861792,
+      "calibrated_mean_V": 15.999999999991076
+    },
+    {
+      "mode": "buck",
+      "corner": "LCf_low",
+      "vin_V": 25.0,
+      "duty": 0.6864199470984572,
+      "IL_min_A": 1.8648047372979737,
+      "IL_peak_A": 2.134981696064112,
+      "ripple_mVpp": 8.076510161570738,
+      "calibrated_mean_V": 15.999999999996112
+    },
+    {
+      "mode": "boost",
+      "corner": "nominal",
+      "vin_V": 23.0,
+      "duty": 0.21642007963747223,
+      "IL_min_A": 2.3492591628733472,
+      "IL_peak_A": 2.756275545499406,
+      "ripple_mVpp": 44.05533878910717,
+      "calibrated_mean_V": 27.99999999999995
+    },
+    {
+      "mode": "boost",
+      "corner": "nominal",
+      "vin_V": 24.0,
+      "duty": 0.179215634260483,
+      "IL_min_A": 2.2605117945860567,
+      "IL_peak_A": 2.613568876532775,
+      "ripple_mVpp": 41.25757809143238,
+      "calibrated_mean_V": 27.999999999997225
+    },
+    {
+      "mode": "boost",
+      "corner": "nominal",
+      "vin_V": 25.0,
+      "duty": 0.14208190809186855,
+      "IL_min_A": 2.185240879389523,
+      "IL_peak_A": 2.477812851571477,
+      "ripple_mVpp": 38.667762618587176,
+      "calibrated_mean_V": 27.99999999999993
+    },
+    {
+      "mode": "boost",
+      "corner": "LCf_low",
+      "vin_V": 23.0,
+      "duty": 0.2164259417700995,
+      "IL_min_A": 2.238356046725316,
+      "IL_peak_A": 2.868275418511126,
+      "ripple_mVpp": 47.60613006375891,
+      "calibrated_mean_V": 28.000000000000014
+    },
+    {
+      "mode": "boost",
+      "corner": "LCf_low",
+      "vin_V": 24.0,
+      "duty": 0.17922016900033175,
+      "IL_min_A": 2.164333199648815,
+      "IL_peak_A": 2.710742036592803,
+      "ripple_mVpp": 44.28914286216923,
+      "calibrated_mean_V": 27.999999999997286
+    },
+    {
+      "mode": "boost",
+      "corner": "LCf_low",
+      "vin_V": 25.0,
+      "duty": 0.14208510982047268,
+      "IL_min_A": 2.105557783865006,
+      "IL_peak_A": 2.5583560803617766,
+      "ripple_mVpp": 41.1467988717682,
+      "calibrated_mean_V": 27.999999999999964
+    }
+  ],
+  "LM2577_compensation_bounds": {
+    "RC_max_allowed_ohm": 2223.062381852552,
+    "RC_selected_max_ohm": 2020.0,
+    "Cout_min_required_F": 0.0005281804753178728,
+    "Cout_actual_min_F": 0.000752,
+    "CC_min_required_F": 5.737501497185293e-07,
+    "CC_selected_nominal_F": 1e-06,
+    "CC_selected_min_F": 9e-07
+  }
+}

@@ -1,0 +1,12 @@
+Calendar: tested 36525 dates with six world offsets at both ends of each day.
+Alarm: enable, one trigger per minute, timeout, stop and rearm across dates; 2 melodies x 3 durations.
+DS18B20 CRC: known scratchpad vector passed.
+Application: home both times, timezone keys and date rollover passed.
+Application: debounced keys, edit/confirm RTC, edit/cancel passed.
+Application: alarm menu, preview, duration, EEPROM persistence and stop passed.
+Application: buzzer short test self-stops after 700 ms.
+Application: PC clock synchronization writes valid date and rejects out-of-range time.
+Application: generated OLED simulation using the production rendering and page-write code.
+DHT11: bit-timing waveform, auto-detection, checksum, 24.3 C / 62% RH and cadence passed.
+DS18B20: 1-Wire presence, ROM, conversion delay, scratchpad and CRC rejection passed.
+Disconnected sensor: returns promptly, reports missing response, other functions can continue.

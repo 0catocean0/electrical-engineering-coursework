@@ -1,0 +1,4 @@
+﻿mode,start_ms,stop_ms,load_ohm,Vout_mean_V,Vout_min_V,Vout_max_V,Vout_pp_mV,Vout_20MHz_pp_mV,Iout_mean_A,efficiency_including_unselected_branch_pct
+Buck before switching,40,44.9,8,15.95503,15.92868,15.98704,58.362,58.357,1.99189,87.332
+Boost,90,99.9,14,27.97982,27.75923,28.09008,330.846,53.56,1.99713,94.508
+Buck after switching back,140,150,8,15.97116,15.95955,15.9788,19.253,19.25,1.9939,93.876

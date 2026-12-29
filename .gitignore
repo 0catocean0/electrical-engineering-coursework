@@ -1,0 +1,70 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+_deps/
+.pytest_cache/
+*.egg-info/
+
+# Embedded / Keil MDK / ARM GCC
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.map
+*.htm
+*.lst
+*.dep
+*.plg
+*.uvgui.*
+*.uvguix.*
+*.bak
+*.scvd
+DebugConfig/
+Listings/
+Objects/
+JLinkLog.txt
+
+# Proteus / Multisim / EDA temporary & huge waveform files
+*.workspace
+*.autosave
+*.pdsbak
+*.DBK
+*.gra
+*.raw
+*.log
+*.fft
+*Security copy*
+*_backup/
+
+# MATLAB / Simulink cache
+slprj/
+*.slxc
+*.autosave
+*.asv
+
+# Ansys Maxwell temporary / large solver results
+*.aedtresults/
+*.mxwlresults/
+*.asol
+*.lock
+
+# Office temporary lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+~$*.doc

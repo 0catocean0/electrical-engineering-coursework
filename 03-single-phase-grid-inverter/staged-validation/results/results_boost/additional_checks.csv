@@ -1,0 +1,2 @@
+BaseStep_s,FineStep_s,BusMeanChange_percent,CurrentMeanChange_percent,CurrentRippleChange_percent,BusRippleChange_percent,ProtectionLogicPassed,StandalonePassed
+2e-07,1e-07,0.000107361070650776,0.0269469483198499,0.0411881806789934,0.0330615820851777,1,1

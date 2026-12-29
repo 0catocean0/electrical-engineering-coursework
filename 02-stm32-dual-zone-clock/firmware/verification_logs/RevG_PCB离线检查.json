@@ -1,0 +1,36 @@
+{
+  "outline_mm": [
+    100,
+    100
+  ],
+  "nets": [
+    "3V3",
+    "BUZ_PWM",
+    "GND",
+    "I2C_SCL",
+    "I2C_SDA",
+    "KEY_BACK",
+    "KEY_DOWN",
+    "KEY_SET",
+    "KEY_UP",
+    "NRST",
+    "TEMP_DQ"
+  ],
+  "components": 16,
+  "tracks": 217,
+  "vias": 10,
+  "minimum_modeled_copper_clearance_mm": 0.6,
+  "project_documents": 53,
+  "minimum_finished_drill_edge_gap_mm": 0.761,
+  "minimum_body_clearance_mm": 2.57,
+  "closest_bodies": [
+    "R1",
+    "U1"
+  ],
+  "oled_installation_area_to_core_mm": 12.502,
+  "buzzer_header_to_module_body_mm": 14.6,
+  "minimum_button_center_spacing_mm": 14,
+  "minimum_pad_annular_ring_mm": 0.4,
+  "through_hole_component_pads": 86,
+  "mechanical_holes": 12
+}

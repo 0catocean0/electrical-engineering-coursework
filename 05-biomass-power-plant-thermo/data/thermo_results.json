@@ -1,0 +1,543 @@
+{
+  "property_model": "IAPWS-IF97",
+  "package_version": "1.5.5",
+  "validation": {
+    "region1_h_kJ_kg": 115.33127302143888,
+    "region1_v_m3_kg": 0.0010021516796866943,
+    "region2_h_kJ_kg": 3335.683753731224
+  },
+  "specifications": {
+    "30MW": {
+      "power_MW": 30.0,
+      "heat_rate_kJ_kWh": 9790.0,
+      "steam_rate_kg_kWh": 3.86,
+      "main_flow_t_h": 116.0,
+      "main_P_MPa": 9.8,
+      "main_T_C": 540.0,
+      "feedwater_T_C": 215.0
+    },
+    "40MW": {
+      "power_MW": 40.0,
+      "heat_rate_kJ_kWh": 8892.0,
+      "steam_rate_kg_kWh": 3.202,
+      "main_flow_t_h": 129.0,
+      "main_P_MPa": 13.73,
+      "main_T_C": 535.0,
+      "feedwater_T_C": 239.8,
+      "hp_out_P_MPa": 2.418,
+      "hp_out_T_C": 326.8,
+      "reheat_P_MPa": 2.12,
+      "reheat_T_C": 535.0,
+      "reheat_flow_t_h": 107.6
+    }
+  },
+  "heat_rate_metrics": {
+    "30MW": {
+      "efficiency_from_given_heat_rate": 0.36772216547497444,
+      "heat_input_at_rated_power_MW": 81.58333333333334,
+      "flow_from_given_steam_rate_t_h": 115.8,
+      "steam_rate_from_flow_and_rated_power_kg_kWh": 3.8666666666666667,
+      "flow_discrepancy_relative_to_steam_rate": 0.0017271157167531026,
+      "power_from_flow_and_given_steam_rate_MW": 30.05181347150259
+    },
+    "40MW": {
+      "efficiency_from_given_heat_rate": 0.4048582995951417,
+      "heat_input_at_rated_power_MW": 98.8,
+      "flow_from_given_steam_rate_t_h": 128.08,
+      "steam_rate_from_flow_and_rated_power_kg_kWh": 3.225,
+      "flow_discrepancy_relative_to_steam_rate": 0.007183010618363461,
+      "power_from_flow_and_given_steam_rate_MW": 40.28732042473454
+    }
+  },
+  "comparison": {
+    "efficiency_gain_percentage_points": 3.7136134120167252,
+    "efficiency_relative_gain": 0.10098965362123269,
+    "heat_rate_relative_reduction": 0.09172625127681311,
+    "rated_power_relative_increase": 0.33333333333333326,
+    "main_flow_relative_increase": 0.11206896551724133,
+    "rated_heat_input_relative_increase": 0.21103166496424897,
+    "new_power_at_old_heat_input_MW": 33.02968960863698,
+    "reheat_flow_fraction_of_main": 0.8341085271317829,
+    "main_minus_reheat_flow_t_h": 21.400000000000006,
+    "reheat_system_pressure_difference_MPa": 0.29800000000000004,
+    "reheat_system_relative_pressure_difference": 0.12324234904880067,
+    "reheat_temperature_increase_C": 208.2,
+    "actual_main_enthalpy_change_kJ_kg": -55.23109038510029,
+    "main_enthalpy_change_raising_pressure_at_540C_kJ_kg": -41.80708008877127,
+    "hp_isentropic_efficiency_from_given_endpoints": 0.7134701074553476
+  },
+  "given_state_properties": {
+    "30MW": {
+      "main_steam": {
+        "P_MPa": 9.8,
+        "T_K": 813.15,
+        "T_C": 540.0,
+        "h_kJ_kg": 3478.9507566574907,
+        "s_kJ_kgK": 6.739013316499772,
+        "v_m3_kg": 0.03586598518320454,
+        "x": null,
+        "region": 2,
+        "phase": "Gas"
+      },
+      "feedwater_pressure_approximation": {
+        "P_MPa": 9.8,
+        "T_K": 488.15,
+        "T_C": 215.0,
+        "h_kJ_kg": 923.1122330571425,
+        "s_kJ_kgK": 2.4579694172799424,
+        "v_m3_kg": 0.0011724234642744298,
+        "x": null,
+        "region": 1,
+        "phase": "Liquid"
+      }
+    },
+    "40MW": {
+      "main_steam": {
+        "P_MPa": 13.73,
+        "T_K": 808.15,
+        "T_C": 535.0,
+        "h_kJ_kg": 3423.7196662723904,
+        "s_kJ_kgK": 6.527254211129285,
+        "v_m3_kg": 0.02464206030703312,
+        "x": null,
+        "region": 2,
+        "phase": "Gas"
+      },
+      "feedwater_pressure_approximation": {
+        "P_MPa": 13.73,
+        "T_K": 512.95,
+        "T_C": 239.80000000000007,
+        "h_kJ_kg": 1037.9710268197794,
+        "s_kJ_kgK": 2.678097072352721,
+        "v_m3_kg": 0.0012134476424252034,
+        "x": null,
+        "region": 1,
+        "phase": "Liquid"
+      },
+      "hp_out": {
+        "P_MPa": 2.418,
+        "T_K": 599.95,
+        "T_C": 326.80000000000007,
+        "h_kJ_kg": 3075.3850531257185,
+        "s_kJ_kgK": 6.7726100198369705,
+        "v_m3_kg": 0.10860156824354815,
+        "x": null,
+        "region": 2,
+        "phase": "Vapour"
+      },
+      "hot_reheat": {
+        "P_MPa": 2.12,
+        "T_K": 808.15,
+        "T_C": 535.0,
+        "h_kJ_kg": 3544.3750678758543,
+        "s_kJ_kgK": 7.503462261203781,
+        "v_m3_kg": 0.17354395081513754,
+        "x": null,
+        "region": 2,
+        "phase": "Gas"
+      }
+    }
+  },
+  "condenser_saturation": {
+    "liquid": {
+      "P_MPa": 0.0085,
+      "T_K": 315.81450626420883,
+      "T_C": 42.66450626420885,
+      "h_kJ_kg": 178.6764379515193,
+      "s_kJ_kgK": 0.6078348827101434,
+      "v_m3_kg": 0.0010089393525831568,
+      "x": null,
+      "region": 1,
+      "phase": "Liquid"
+    },
+    "vapor": {
+      "P_MPa": 0.0085,
+      "T_K": 315.81450626420883,
+      "T_C": 42.66450626420885,
+      "h_kJ_kg": 2578.2969225621137,
+      "s_kJ_kgK": 8.206044532115126,
+      "v_m3_kg": 17.095241864334444,
+      "x": null,
+      "region": 2,
+      "phase": "Vapour"
+    },
+    "temperature_difference_to_27C_water_C": 15.664506264208853,
+    "temperature_difference_to_33C_water_C": 9.664506264208853
+  },
+  "endpoint_heat_estimates": {
+    "30MW": {
+      "main_flow_kg_s": 32.22222222222222,
+      "main_boiler_heat_MW": 82.35479687156678,
+      "reheat_heat_MW": 0.0,
+      "total_heat_MW": 82.35479687156678,
+      "efficiency_from_endpoint_estimate": 0.36427750586022734,
+      "difference_from_heat_rate_heat_input_MW": 0.7714635382334336,
+      "relative_difference_from_heat_rate_heat_input": 0.00945614142880613,
+      "feedwater_pressure_sensitivity": [
+        {
+          "feedwater_pressure_MPa": 9.8,
+          "feedwater_h_kJ_kg": 923.1122330571425,
+          "main_boiler_heat_MW": 82.35479687156678,
+          "total_heat_MW": 82.35479687156678
+        },
+        {
+          "feedwater_pressure_MPa": 10.8,
+          "feedwater_h_kJ_kg": 923.4583142858012,
+          "main_boiler_heat_MW": 82.34364536530998,
+          "total_heat_MW": 82.34364536530998
+        },
+        {
+          "feedwater_pressure_MPa": 11.8,
+          "feedwater_h_kJ_kg": 923.8088477656879,
+          "main_boiler_heat_MW": 82.33235039762477,
+          "total_heat_MW": 82.33235039762477
+        },
+        {
+          "feedwater_pressure_MPa": 12.8,
+          "feedwater_h_kJ_kg": 924.1637456289377,
+          "main_boiler_heat_MW": 82.32091479980893,
+          "total_heat_MW": 82.32091479980893
+        }
+      ]
+    },
+    "40MW": {
+      "main_flow_kg_s": 35.833333333333336,
+      "main_boiler_heat_MW": 85.4893262470519,
+      "reheat_heat_MW": 14.017590440865167,
+      "total_heat_MW": 99.50691668791707,
+      "efficiency_from_endpoint_estimate": 0.40198210668562623,
+      "difference_from_heat_rate_heat_input_MW": 0.7069166879170723,
+      "relative_difference_from_heat_rate_heat_input": 0.007155027205638431,
+      "feedwater_pressure_sensitivity": [
+        {
+          "feedwater_pressure_MPa": 13.73,
+          "feedwater_h_kJ_kg": 1037.9710268197794,
+          "main_boiler_heat_MW": 85.4893262470519,
+          "total_heat_MW": 99.50691668791707
+        },
+        {
+          "feedwater_pressure_MPa": 14.73,
+          "feedwater_h_kJ_kg": 1038.1514476164189,
+          "main_boiler_heat_MW": 85.48286116850565,
+          "total_heat_MW": 99.50045160937081
+        },
+        {
+          "feedwater_pressure_MPa": 15.73,
+          "feedwater_h_kJ_kg": 1038.3390643899822,
+          "main_boiler_heat_MW": 85.47613823411963,
+          "total_heat_MW": 99.4937286749848
+        },
+        {
+          "feedwater_pressure_MPa": 16.73,
+          "feedwater_h_kJ_kg": 1038.5337088611407,
+          "main_boiler_heat_MW": 85.46916347390311,
+          "total_heat_MW": 99.48675391476827
+        }
+      ]
+    }
+  },
+  "ideal_cycles": {
+    "simple_30MW": {
+      "model": "No regeneration; isentropic turbine and pump; no mechanical/electrical losses",
+      "reheat_pressure_drop_model": "None",
+      "states": {
+        "condensed_liquid": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 178.6764379515193,
+          "s_kJ_kgK": 0.6078348827101434,
+          "v_m3_kg": 0.0010089393525831568,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "pump_out": {
+          "P_MPa": 9.8,
+          "T_K": 316.11875780430904,
+          "T_C": 42.968757804309064,
+          "h_kJ_kg": 188.53497335758848,
+          "s_kJ_kgK": 0.6078348827101453,
+          "v_m3_kg": 0.0010047737688380705,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "main_steam": {
+          "P_MPa": 9.8,
+          "T_K": 813.15,
+          "T_C": 540.0,
+          "h_kJ_kg": 3478.9507566574907,
+          "s_kJ_kgK": 6.739013316499772,
+          "v_m3_kg": 0.03586598518320454,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "turbine_out": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 2114.9880223096097,
+          "s_kJ_kgK": 6.739013316499772,
+          "v_m3_kg": 13.794757346917635,
+          "x": 0.8069240935290279,
+          "region": 4,
+          "phase": "Two phases"
+        }
+      },
+      "boiler_heat_kJ_kg": 3290.415783299902,
+      "reheat_heat_kJ_kg": 0.0,
+      "heat_in_kJ_kg": 3290.415783299902,
+      "heat_out_kJ_kg": 1936.3115843580904,
+      "turbine_work_kJ_kg": 1363.962734347881,
+      "pump_work_kJ_kg": 9.858535406069194,
+      "net_work_kJ_kg": 1354.1041989418118,
+      "thermal_efficiency": 0.4115298151116342,
+      "balance_residual_kJ_kg": 0.0
+    },
+    "simple_40MW_parameters_counterfactual": {
+      "model": "No regeneration; isentropic turbine and pump; no mechanical/electrical losses",
+      "reheat_pressure_drop_model": "None",
+      "states": {
+        "condensed_liquid": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 178.6764379515193,
+          "s_kJ_kgK": 0.6078348827101434,
+          "v_m3_kg": 0.0010089393525831568,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "pump_out": {
+          "P_MPa": 13.73,
+          "T_K": 316.24189989796696,
+          "T_C": 43.09189989796698,
+          "h_kJ_kg": 192.4805099128732,
+          "s_kJ_kgK": 0.6078348827101425,
+          "v_m3_kg": 0.0010031360933829242,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "main_steam": {
+          "P_MPa": 13.73,
+          "T_K": 808.15,
+          "T_C": 535.0,
+          "h_kJ_kg": 3423.7196662723904,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 0.02464206030703312,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "turbine_out": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 2048.1115460742344,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 13.318347819118893,
+          "x": 0.7790544880375462,
+          "region": 4,
+          "phase": "Two phases"
+        }
+      },
+      "boiler_heat_kJ_kg": 3231.2391563595174,
+      "reheat_heat_kJ_kg": 0.0,
+      "heat_in_kJ_kg": 3231.2391563595174,
+      "heat_out_kJ_kg": 1869.435108122715,
+      "turbine_work_kJ_kg": 1375.608120198156,
+      "pump_work_kJ_kg": 13.804071961353912,
+      "net_work_kJ_kg": 1361.8040482368021,
+      "thermal_efficiency": 0.42144947567764734,
+      "balance_residual_kJ_kg": 2.2737367544323206e-13
+    },
+    "reheat_40MW_with_drop": {
+      "model": "No regeneration; isentropic turbine and pump; no mechanical/electrical losses",
+      "reheat_pressure_drop_model": "Adiabatic isenthalpic pressure drop from 2.418 to 2.12 MPa",
+      "states": {
+        "condensed_liquid": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 178.6764379515193,
+          "s_kJ_kgK": 0.6078348827101434,
+          "v_m3_kg": 0.0010089393525831568,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "pump_out": {
+          "P_MPa": 13.73,
+          "T_K": 316.24189989796696,
+          "T_C": 43.09189989796698,
+          "h_kJ_kg": 192.4805099128732,
+          "s_kJ_kgK": 0.6078348827101425,
+          "v_m3_kg": 0.0010031360933829242,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "main_steam": {
+          "P_MPa": 13.73,
+          "T_K": 808.15,
+          "T_C": 535.0,
+          "h_kJ_kg": 3423.7196662723904,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 0.02464206030703312,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "hp_out": {
+          "P_MPa": 2.418,
+          "T_K": 542.3032131304788,
+          "T_C": 269.1532131304788,
+          "h_kJ_kg": 2935.4937272922175,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 0.09520974037411245,
+          "x": null,
+          "region": 2,
+          "phase": "Vapour"
+        },
+        "cold_reheat": {
+          "P_MPa": 2.12,
+          "T_K": 537.821668594809,
+          "T_C": 264.67166859480903,
+          "h_kJ_kg": 2935.4937272922175,
+          "s_kJ_kgK": 6.583343014376357,
+          "v_m3_kg": 0.10866273208998803,
+          "x": null,
+          "region": 2,
+          "phase": "Vapour"
+        },
+        "hot_reheat": {
+          "P_MPa": 2.12,
+          "T_K": 808.15,
+          "T_C": 535.0,
+          "h_kJ_kg": 3544.3750678758543,
+          "s_kJ_kgK": 7.503462261203781,
+          "v_m3_kg": 0.17354395081513754,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "turbine_out": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 2356.4116512686164,
+          "s_kJ_kgK": 7.503462261203781,
+          "v_m3_kg": 15.514592534809594,
+          "x": 0.9075331817191483,
+          "region": 4,
+          "phase": "Two phases"
+        }
+      },
+      "boiler_heat_kJ_kg": 3231.2391563595174,
+      "reheat_heat_kJ_kg": 608.8813405836368,
+      "heat_in_kJ_kg": 3840.120496943154,
+      "heat_out_kJ_kg": 2177.735213317097,
+      "turbine_work_kJ_kg": 1676.1893555874108,
+      "pump_work_kJ_kg": 13.804071961353912,
+      "net_work_kJ_kg": 1662.385283626057,
+      "thermal_efficiency": 0.43289925015357283,
+      "balance_residual_kJ_kg": 2.2737367544323206e-13
+    },
+    "reheat_40MW_no_drop": {
+      "model": "No regeneration; isentropic turbine and pump; no mechanical/electrical losses",
+      "reheat_pressure_drop_model": "None",
+      "states": {
+        "condensed_liquid": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 178.6764379515193,
+          "s_kJ_kgK": 0.6078348827101434,
+          "v_m3_kg": 0.0010089393525831568,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "pump_out": {
+          "P_MPa": 13.73,
+          "T_K": 316.24189989796696,
+          "T_C": 43.09189989796698,
+          "h_kJ_kg": 192.4805099128732,
+          "s_kJ_kgK": 0.6078348827101425,
+          "v_m3_kg": 0.0010031360933829242,
+          "x": null,
+          "region": 1,
+          "phase": "Liquid"
+        },
+        "main_steam": {
+          "P_MPa": 13.73,
+          "T_K": 808.15,
+          "T_C": 535.0,
+          "h_kJ_kg": 3423.7196662723904,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 0.02464206030703312,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "hp_out": {
+          "P_MPa": 2.418,
+          "T_K": 542.3032131304788,
+          "T_C": 269.1532131304788,
+          "h_kJ_kg": 2935.4937272922175,
+          "s_kJ_kgK": 6.527254211129285,
+          "v_m3_kg": 0.09520974037411245,
+          "x": null,
+          "region": 2,
+          "phase": "Vapour"
+        },
+        "cold_reheat": {
+          "P_MPa": 2.418,
+          "T_K": 542.3032131304791,
+          "T_C": 269.1532131304791,
+          "h_kJ_kg": 2935.493727292219,
+          "s_kJ_kgK": 6.5272542111292875,
+          "v_m3_kg": 0.09520974037411253,
+          "x": null,
+          "region": 2,
+          "phase": "Vapour"
+        },
+        "hot_reheat": {
+          "P_MPa": 2.418,
+          "T_K": 808.15,
+          "T_C": 535.0,
+          "h_kJ_kg": 3541.4713280991805,
+          "s_kJ_kgK": 7.4400494349435675,
+          "v_m3_kg": 0.15185801780890187,
+          "x": null,
+          "region": 2,
+          "phase": "Gas"
+        },
+        "turbine_out": {
+          "P_MPa": 0.0085,
+          "T_K": 315.81450626420883,
+          "T_C": 42.66450626420885,
+          "h_kJ_kg": 2336.384997108978,
+          "s_kJ_kgK": 7.4400494349435675,
+          "v_m3_kg": 15.371928187214449,
+          "x": 0.899187422759315,
+          "region": 4,
+          "phase": "Two phases"
+        }
+      },
+      "boiler_heat_kJ_kg": 3231.2391563595174,
+      "reheat_heat_kJ_kg": 605.9776008069616,
+      "heat_in_kJ_kg": 3837.216757166479,
+      "heat_out_kJ_kg": 2157.7085591574587,
+      "turbine_work_kJ_kg": 1693.3122699703754,
+      "pump_work_kJ_kg": 13.804071961353912,
+      "net_work_kJ_kg": 1679.5081980090215,
+      "thermal_efficiency": 0.43768916490639503,
+      "balance_residual_kJ_kg": -1.1368683772161603e-12
+    }
+  }
+}

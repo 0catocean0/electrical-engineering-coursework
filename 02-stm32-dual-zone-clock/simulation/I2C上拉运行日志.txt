@@ -1,0 +1,3 @@
+#I:PROSPICE 8.13.00 (Build 32709) (C) Labcenter Electronics 1993-2023.
+#I:Net VDD taken as alias for VCC
+#I:Loaded netlist 'rc.sdf' for design 'STM32_DUAL_CLOCK_RC'

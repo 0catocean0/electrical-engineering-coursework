@@ -1,0 +1,2 @@
+PWMNonoverlapPassed,PWMDeadtimePassed,PWMOvercurrentLatchPassed,PWMResetPassed,ControllerFaultPassed,MetricsAnalyticPassed,MetricsPhaseInvariantPassed,MetricsSignedPowerPassed,RepeatedEndpointRejected,NonuniformSamplingRejected,BaseStep_s,FineStep_s,PowerChange_percent,CurrentRMSChange_percent,THD40Change_percentagePoints,BroadbandChange_percentagePoints,StepComparisonPassed,StandalonePower_W,StandaloneTruePF,StandalonePassed
+1,1,1,1,1,1,1,1,1,1,1.25e-07,6.25e-08,0.00560659365238761,0.0159933953207658,0.414357279800995,0.623061337522435,1,698.598688445872,0.999772949392089,1

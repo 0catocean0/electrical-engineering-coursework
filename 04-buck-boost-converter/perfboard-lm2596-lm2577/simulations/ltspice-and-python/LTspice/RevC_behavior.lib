@@ -1,0 +1,28 @@
+* Educational switching models for the Rev C schematics.
+* Physical TO-220-5 pin order. Independent 1.23 V reference.
+* No device current limit, thermal model, or manufacturer compensation model.
+
+.model SB560_DEMO D(Is=4u N=1.45 Rs=0.03 Cjo=320p Bv=60 Ibv=100u)
+.model REVC_SWITCH SW(Ron=0.05 Roff=100Meg Vt=2.5 Vh=0)
+
+.subckt LM2596_ADJ_REVC VIN SW GND FB ENABLE_N
+Vdrop VIN QIN 1
+Smain QIN SW gate GND REVC_SWITCH
+Vramp ramp GND PULSE(0 1 0 6.646667u 10n 10n 6.666667u)
+Rcomp comp int 2k
+Ccomp int GND 1u
+Rleak int GND 100Meg
+Bgm GND comp I=20u*limit((time-8m)/1m,0,1)*limit(1.23-V(FB,GND),-1,1)
+Bduty duty GND V=limit(0.712+0.5*(1.23-V(FB,GND))+V(comp,GND),0,min(0.9,time/8m))
+Bgate gate GND V=if(V(ENABLE_N,GND)<1.3,if(V(ramp,GND)<V(duty,GND),5,0),0)
+.ends LM2596_ADJ_REVC
+
+.subckt LM2577_ADJ_REVC COMP FB GND SW VIN
+Smain SW QLO gate GND REVC_SWITCH
+Vdrop QLO GND 1
+Vramp ramp GND PULSE(0 1 0 19.210769u 10n 10n 19.230769u)
+Bgm GND COMP I=35u*limit((time-8m)/1m,0,1)*limit(1.23-V(FB,GND),-1,1)
+Rleak COMP GND 100Meg
+Bduty duty GND V=limit(0.156+0.28*(1.23-V(FB,GND))+V(COMP,GND),0,0.45*min(1,time/8m))
+Bgate gate GND V=if(V(VIN,GND)>3.5,if(V(ramp,GND)<V(duty,GND),5,0),0)
+.ends LM2577_ADJ_REVC

@@ -1,0 +1,29 @@
+STM32 ST-LINK CLI v3.6.0.0
+STM32 ST-LINK Command Line Interface
+
+ST-LINK Firmware version: V2J29S7
+Connected via SWD.
+SWD Frequency = 100K.
+Target voltage = 3.3 V
+Connection mode: Normal
+Reset mode: Software reset
+Device ID: 0x410 
+Device flash Size: 64 Kbytes
+Device family: STM32F10xx Medium-density
+
+Loading file...
+Flash Programming:
+  File : <workspace>
+  Address : 0x08000000
+Memory programming...
+�������������������������������������������������� 0%
+ 0%��������������������������������� 67%����������������� 100%
+Reading and verifying device memory...
+�������������������������������������������������� 0%
+ 0%�������������������������������������������������� 100%
+Memory programmed in 5s and 672ms.
+Verification...OK
+Programming Complete.
+
+MCU Reset.
+

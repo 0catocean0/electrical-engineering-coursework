@@ -1,0 +1,9 @@
+#I:PROSPICE 8.13.00 (Build 32709) (C) Labcenter Electronics 1993-2023.
+#I:Net VDD taken as alias for VCC
+#I:Loaded netlist 'main.sdf' for design 'STM32_DUAL_CLOCK_MAIN'
+#I:Loading HEX file 'rev_g_clock.hex'.
+%S=M_CM3CORE
+%E=000A
+#I:Read total of 11240 bytes from file 'rev_g_clock.hex'.
+%S=M_CM3CORE
+%E=000A

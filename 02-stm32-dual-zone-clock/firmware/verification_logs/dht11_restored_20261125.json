@@ -1,0 +1,41 @@
+[
+  {
+    "Uptime_ms": 46741,
+    "RTC_time": "202400",
+    "OLED_frames": 517,
+    "Sensor_kind": 2,
+    "Valid_samples": 16,
+    "Temperature_C": 27.7,
+    "Relative_humidity": 42,
+    "J3_idle": 1,
+    "DS_probe": 2,
+    "DHT_probe": 7,
+    "Attempts": 16
+  },
+  {
+    "Uptime_ms": 50444,
+    "RTC_time": "202404",
+    "OLED_frames": 558,
+    "Sensor_kind": 2,
+    "Valid_samples": 17,
+    "Temperature_C": 27.1,
+    "Relative_humidity": 41,
+    "J3_idle": 1,
+    "DS_probe": 2,
+    "DHT_probe": 7,
+    "Attempts": 17
+  },
+  {
+    "Uptime_ms": 54015,
+    "RTC_time": "202407",
+    "OLED_frames": 598,
+    "Sensor_kind": 2,
+    "Valid_samples": 18,
+    "Temperature_C": 27.7,
+    "Relative_humidity": 41,
+    "J3_idle": 1,
+    "DS_probe": 2,
+    "DHT_probe": 7,
+    "Attempts": 18
+  }
+]

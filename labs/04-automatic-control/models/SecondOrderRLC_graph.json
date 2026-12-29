@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {"id": "Vs", "type": "Modelica.Electrical.Analog.Sources.StepVoltage", "x": -60, "y": 20},
+    {"id": "G", "type": "Modelica.Electrical.Analog.Basic.Ground", "x": -60, "y": -20},
+    {"id": "R1", "type": "Modelica.Electrical.Analog.Basic.Resistor", "x": -10, "y": 20},
+    {"id": "L1", "type": "Modelica.Electrical.Analog.Basic.Inductor", "x": 30, "y": 20},
+    {"id": "C1", "type": "Modelica.Electrical.Analog.Basic.Capacitor", "x": 70, "y": 20},
+    {"id": "Gnd", "type": "Modelica.Electrical.Analog.Basic.Ground", "x": 70, "y": -20},
+    {"id": "vR", "type": "Modelica.Electrical.Analog.Sensors.VoltageSensor", "x": -10, "y": -10},
+    {"id": "vL", "type": "Modelica.Electrical.Analog.Sensors.VoltageSensor", "x": 30, "y": -10},
+    {"id": "vC", "type": "Modelica.Electrical.Analog.Sensors.VoltageSensor", "x": 70, "y": -10}
+  ],
+  "edges": [
+    {"source": {"node": "Vs", "port": "p"}, "target": {"node": "R1", "port": "p"}},
+    {"source": {"node": "R1", "port": "n"}, "target": {"node": "L1", "port": "p"}},
+    {"source": {"node": "L1", "port": "n"}, "target": {"node": "C1", "port": "p"}},
+    {"source": {"node": "C1", "port": "n"}, "target": {"node": "Vs", "port": "n"}},
+    {"source": {"node": "Vs", "port": "n"}, "target": {"node": "Gnd", "port": "p"}},
+    {"source": {"node": "Vs", "port": "n"}, "target": {"node": "G", "port": "p"}},
+    {"source": {"node": "vR", "port": "p"}, "target": {"node": "R1", "port": "p"}},
+    {"source": {"node": "vR", "port": "n"}, "target": {"node": "R1", "port": "n"}},
+    {"source": {"node": "vL", "port": "p"}, "target": {"node": "L1", "port": "p"}},
+    {"source": {"node": "vL", "port": "n"}, "target": {"node": "L1", "port": "n"}},
+    {"source": {"node": "vC", "port": "p"}, "target": {"node": "C1", "port": "p"}},
+    {"source": {"node": "vC", "port": "n"}, "target": {"node": "C1", "port": "n"}}
+  ]
+}
